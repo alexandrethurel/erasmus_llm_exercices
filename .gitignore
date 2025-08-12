@@ -1,0 +1,17 @@
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+models/
+!models/README.md
+*.wav
+*.mp3
+*.ipynb_checkpoints/
+results.csv
+.vscode/
+.idea/
